@@ -421,14 +421,15 @@
   }
 
   .card-featured{
-    grid-column: 1 / -1;
     text-align: center;
     border-color: rgba(195,160,90,0.6);
   }
   .card-featured .card-mark{ color: var(--gold-soft); }
-  .card-featured h3{ font-size: 1.5rem; }
-  .card-featured p:not(.card-mark){ max-width: 40rem; margin-left: auto; margin-right: auto; font-size: 1.12rem; }
-  .card-featured .btn{ margin-top: 1.6rem; }
+  .card-featured h2{ margin-top: 0.9rem; font-size: clamp(1.5rem, 3vw, 2rem); color: var(--parchment); }
+  .year-ahead{ padding-bottom: 0; }
+  .card-featured p:not(.card-mark):not(.card-price){ max-width: 40rem; margin-left: auto; margin-right: auto; font-size: 1.12rem; }
+  .card-featured .card-price{ font-family:'Cinzel', serif; font-size: 1.6rem; color: var(--gold-soft); }
+  .card-featured .btn{ margin-top: 1.4rem; }
 
   .spread-diagram img{
     width: 100%;
@@ -572,6 +573,16 @@
   <div class="scroll-cue" aria-hidden="true"></div>
 </header>
 
+<section id="year-ahead" class="year-ahead">
+  <div class="card card-featured">
+    <p class="card-mark">New Year's Special</p>
+    <h2>Your 2027 Reading</h2>
+    <p>A full Violette Spread for the year ahead: what you're carrying in from 2026, what's asking to grow, and where your own choices matter most. Not a list of predictions. A map to start the year with.</p>
+    <p class="card-price">$100</p>
+    <a class="btn" href="https://calendly.com/VioletteForrest" target="_blank" rel="noopener">Book Your 2027 Reading</a>
+  </div>
+</section>
+
 <section id="about" class="about bio">
   <div>
     <p class="eyebrow">The Reader</p>
@@ -603,12 +614,6 @@
     <div class="divider"></div>
   </div>
   <div class="readings-grid">
-    <div class="card card-featured">
-      <p class="card-mark">New for the New Year</p>
-      <h3>Your 2027 Reading</h3>
-      <p>A full Violette Spread for the year ahead: what you're carrying in from 2026, what's asking to grow, and where your own choices matter most. Not a list of predictions. A map to start the year with.</p>
-      <a class="btn" href="https://calendly.com/VioletteForrest" target="_blank" rel="noopener">Book Your 2027 Reading</a>
-    </div>
     <div class="card">
       <p class="card-mark">I.</p>
       <h3>Personal Reading</h3>
