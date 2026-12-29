@@ -420,6 +420,16 @@
     font-size: 1.02rem;
   }
 
+  .card-featured{
+    grid-column: 1 / -1;
+    text-align: center;
+    border-color: rgba(195,160,90,0.6);
+  }
+  .card-featured .card-mark{ color: var(--gold-soft); }
+  .card-featured h3{ font-size: 1.5rem; }
+  .card-featured p:not(.card-mark){ max-width: 40rem; margin-left: auto; margin-right: auto; font-size: 1.12rem; }
+  .card-featured .btn{ margin-top: 1.6rem; }
+
   .spread-diagram img{
     width: 100%;
     max-width: 880px;
@@ -567,7 +577,7 @@
     <p class="eyebrow">The Reader</p>
     <h2 style="margin-top:0.6rem;">About Me</h2>
     <p style="margin-top:1.6rem;">I'm Amy, and I read tarot the way I do everything else: honestly, thoroughly, and with a healthy sense of humor.</p>
-    <p>By day, I'm a technology program leader. I've spent my career untangling complicated systems at companies like Airbnb, finding the patterns underneath the noise, and telling people what's actually going on, even when it isn't what they hoped to hear. That same instinct shapes my readings. I won't give you vague reassurance or doom-and-gloom theatrics. I'll tell you what the cards are showing, clearly and kindly.</p>
+    <p>I believe we choose more of this life than we remember. Before we get here, our souls make agreements: who we'll meet, what we'll learn, and which people will turn everything upside down for our own good. I call those <strong>soul contracts</strong>, and they're at the center of how I read. I believe things happen for a reason, and that the universe is conspiring for our growth, even when it has a questionable sense of timing.</p>
     <p>Tarot is at the heart of my practice, but I don't read the cards in isolation. I weave in <strong>astrology</strong> to understand the energies shaping your life right now: the transits pushing you to grow, the patterns written into your natal chart, and the timing that may be at play. <strong>Numerology</strong> adds another layer, revealing the meaning behind the numbers that keep appearing in your cards, your dates, and your life. Together, they create a richer, more complete picture than any one tool could show on its own.</p>
     <p>I'm an Aquarius sun with a Leo moon and a Libra ascendant, which means I'm equal parts analyst and believer, with a deep need for balance and fairness. I keep a running log of the strange words and images that psychically surface in my mind, just to see what patterns emerge. I practice with a circle of friends who started out as a tarot class and became something closer to a soul group.</p>
     <p>What I value most in a reading is <strong>truth, respect, and agency</strong>. The cards don't decide your life. You do. My job is to help you see clearly enough to choose well.</p>
@@ -593,6 +603,12 @@
     <div class="divider"></div>
   </div>
   <div class="readings-grid">
+    <div class="card card-featured">
+      <p class="card-mark">New for the New Year</p>
+      <h3>Your 2027 Reading</h3>
+      <p>A full Violette Spread for the year ahead: what you're carrying in from 2026, what's asking to grow, and where your own choices matter most. Not a list of predictions. A map to start the year with.</p>
+      <a class="btn" href="https://calendly.com/VioletteForrest" target="_blank" rel="noopener">Book Your 2027 Reading</a>
+    </div>
     <div class="card">
       <p class="card-mark">I.</p>
       <h3>Personal Reading</h3>
